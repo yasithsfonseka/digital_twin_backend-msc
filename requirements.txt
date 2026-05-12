@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+textblob
+deepface
+opencv-python-headless
+numpy
+python-multipart
